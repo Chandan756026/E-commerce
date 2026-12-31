@@ -62,7 +62,7 @@ const styleImages = [
   "/cover2.jpg",
   "/cover3.jpg",
   "/banner1.jpg",
-  "/cover.webp",
+  "/shirt-style.webp",
   "/top-banner2.jpg",
 ];
 
